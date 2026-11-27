@@ -1,0 +1,139 @@
+<mxfile host="Electron">
+  <diagram id="P07_2406045_LAB_sequence_keputusan_v01" name="P07_2406045_LAB_sequence_keputusan_v01">
+    <mxGraphModel dx="1410" dy="1039" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="980" pageHeight="1060" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="a" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=36;fontStyle=1;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" value="Petugas Laboratorium" vertex="1">
+          <mxGeometry height="930" width="160" x="70" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="s" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=36;fontStyle=1;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":Sistem Peminjaman" vertex="1">
+          <mxGeometry height="930" width="160" x="400" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="pm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=36;fontStyle=1;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value=":Peminjaman" vertex="1">
+          <mxGeometry height="930" width="160" x="760" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="act1" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="795" width="10" x="475" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="act2" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="835" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="act3" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="835" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="act4" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="835" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="frame0" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=50;height=22;fontStyle=1;fillColor=none;strokeColor=#000000;" value="alt" vertex="1">
+          <mxGeometry height="130" width="580" x="60" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="sep1" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="430" as="sourcePoint" />
+            <mxPoint x="640" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="frame2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=50;height=22;fontStyle=1;fillColor=none;strokeColor=#000000;" value="alt" vertex="1">
+          <mxGeometry height="455" width="880" x="60" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="sep3" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="745" as="sourcePoint" />
+            <mxPoint x="940" y="745" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg0" edge="1" parent="1" source="a" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=0.09677;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.01258;entryDx=0;entryDy=0;entryPerimeter=0;" target="act1" value="1. membuka daftar pengajuan yang&lt;br&gt;berstatus Menunggu Keputusan">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="180" as="sourcePoint" />
+            <mxPoint x="475" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg1" edge="1" parent="1" source="act1" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.08805;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.00000;entryDx=0;entryDy=0;entryPerimeter=0;" target="act2" value="2a. mengambil daftar pengajuan&lt;br&gt;berstatus Menunggu Keputusan">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="485" y="240" as="sourcePoint" />
+            <mxPoint x="835" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg2" edge="1" parent="1" source="act2" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;dashed=1;endSize=9;exitX=0;exitY=1.00000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.15094;entryDx=0;entryDy=0;entryPerimeter=0;" target="act1" value="daftar pengajuan Menunggu Keputusan">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="835" y="290" as="sourcePoint" />
+            <mxPoint x="485" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg3" edge="1" parent="1" source="act1" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;endSize=7;exitX=0;exitY=0.21384;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.26882;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="a" value="2b. menampilkan daftar pengajuan tersebut">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="475" y="340" as="sourcePoint" />
+            <mxPoint x="150" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg4" edge="1" parent="1" source="act1" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.39623;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.42473;entryDx=0;entryDy=0;entryPerimeter=0;" target="a" value="menampilkan pesan pengajuan&lt;br&gt;tidak dapat diproses">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="475" y="485" as="sourcePoint" />
+            <mxPoint x="150" y="485" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg5" edge="1" parent="1" source="a" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=0.52151;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.50943;entryDx=0;entryDy=0;entryPerimeter=0;" target="act1" value="3. memilih pengajuan dan menetapkan persetujuan">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="575" as="sourcePoint" />
+            <mxPoint x="475" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg6" edge="1" parent="1" source="act1" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.56604;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.10000;entryDx=0;entryDy=0;entryPerimeter=0;" target="act3" value="4a. prosesKeputusan():&lt;br&gt;mengubah status menjadi Disetujui">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="485" y="620" as="sourcePoint" />
+            <mxPoint x="835" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg7" edge="1" parent="1" source="act3" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;dashed=1;endSize=9;exitX=0;exitY=1.00000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.62264;entryDx=0;entryDy=0;entryPerimeter=0;" target="act1" value="status Disetujui tersimpan">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="835" y="665" as="sourcePoint" />
+            <mxPoint x="485" y="665" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg8" edge="1" parent="1" source="act1" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.68553;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.67204;entryDx=0;entryDy=0;entryPerimeter=0;" target="a" value="4b. menampilkan konfirmasi">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="475" y="715" as="sourcePoint" />
+            <mxPoint x="150" y="715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg9" edge="1" parent="1" source="a" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=0.76344;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.79245;entryDx=0;entryDy=0;entryPerimeter=0;" target="act1" value="5. memilih pengajuan dan menetapkan penolakan">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="800" as="sourcePoint" />
+            <mxPoint x="475" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg10" edge="1" parent="1" source="act1" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.84277;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.10000;entryDx=0;entryDy=0;entryPerimeter=0;" target="act4" value="6a. prosesKeputusan():&lt;br&gt;mengubah status menjadi Ditolak">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="485" y="840" as="sourcePoint" />
+            <mxPoint x="835" y="840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg11" edge="1" parent="1" source="act4" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;dashed=1;endSize=9;exitX=0;exitY=1.00000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.89937;entryDx=0;entryDy=0;entryPerimeter=0;" target="act1" value="status Ditolak tersimpan">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="835" y="885" as="sourcePoint" />
+            <mxPoint x="485" y="885" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg12" edge="1" parent="1" source="act1" style="html=1;rounded=0;verticalAlign=bottom;fontSize=11;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.96855;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.91398;entryDx=0;entryDy=0;entryPerimeter=0;" target="a" value="6b. menampilkan konfirmasi penolakan">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="475" y="940" as="sourcePoint" />
+            <mxPoint x="150" y="940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="txt0" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=0;labelBackgroundColor=#ffffff;" value="[pengajuan ditemukan dan status belum berubah]" vertex="1">
+          <mxGeometry height="18" width="322" x="120" y="373" as="geometry" />
+        </mxCell>
+        <mxCell id="txt1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=0;labelBackgroundColor=#ffffff;" value="[pengajuan tidak ditemukan atau status sudah berubah]" vertex="1">
+          <mxGeometry height="18" width="371" x="70" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="txt2" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=0;labelBackgroundColor=#ffffff;" value="[petugas menyetujui]" vertex="1">
+          <mxGeometry height="18" width="180" x="120" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="txt3" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=0;labelBackgroundColor=#ffffff;" value="[petugas menolak]" vertex="1">
+          <mxGeometry height="18" width="160" x="70" y="749" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
